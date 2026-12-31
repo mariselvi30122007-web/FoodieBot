@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FoodieBot - Food Ordering</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>🍔 FoodieBot</h1>
+            <p>Your Smart AI Food Assistant</p>
+        </header>
+
+        <section class="menu">
+            <h2>Our Food Menu</h2>
+
+            <div class="food">
+                <span>🍕 Pizza</span>
+                <b>₹199</b>
+            </div>
+
+            <div class="food">
+                <span>🍔 Burger</span>
+                <b>₹99</b>
+            </div>
+
+            <div class="food">
+                <span>🥪 Sandwich</span>
+                <b>₹79</b>
+            </div>
+
+            <div class="food">
+                <span>🍝 Pasta</span>
+                <b>₹149</b>
+            </div>
+
+            <div class="food">
+                <span>🍟 French Fries</span>
+                <b>₹89</b>
+            </div>
+        </section>
+
+        <section class="chatbox">
+            <h2>Chat With FoodieBot 💬</h2>
+
+            <div id="messages" aria-live="polite">
+                <div class="bot-message">
+                    Hello! Welcome to FoodieBot.
+                    What would you like to eat today?
+                </div>
+            </div>
+
+            <div class="input-area">
+                <input
+                    type="text"
+                    id="userInput"
+                    placeholder="Ask me about food..."
+                    autocomplete="off"
+                >
+
+                <button id="sendBtn" type="button">
+                    Send
+                </button>
+            </div>
+        </section>
+
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
